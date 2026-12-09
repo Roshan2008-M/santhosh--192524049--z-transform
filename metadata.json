@@ -1,0 +1,6 @@
+{
+  "name": "Z-Transform IQ",
+  "description": "Interactive Discrete Signal Processing and Symbolic Z-Transform Mathematical Analysis Platform with Live Step-by-Step Differentiation Solver and Signal Visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
